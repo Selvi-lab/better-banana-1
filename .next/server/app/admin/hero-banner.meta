@@ -1,0 +1,39 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/admin/layout,_N_T_/admin/hero-banner/layout,_N_T_/admin/hero-banner/page,_N_T_/admin/hero-banner"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/admin/hero-banner/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 96,
+        "slots": {
+          "children": {
+            "hints": 96,
+            "slots": {
+              "children": {
+                "hints": 160,
+                "slots": null
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/973391f9f080092ef65ef4e6ec3eaa01e8a2e67d73ea25041b9c92f1ca7eb1c0/$/admin/hero-banner",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/admin/hero-banner/page"
+    },
+    "isFallback": false
+  }
+}

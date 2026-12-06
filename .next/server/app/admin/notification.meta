@@ -1,0 +1,39 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/admin/layout,_N_T_/admin/notification/layout,_N_T_/admin/notification/page,_N_T_/admin/notification"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/admin/notification/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 96,
+        "slots": {
+          "children": {
+            "hints": 96,
+            "slots": {
+              "children": {
+                "hints": 160,
+                "slots": null
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/dca06293182aeb7d0f9564580b87d572fc4258fdd00e9589dd0b9524a5fc9610/$/admin/notification",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/admin/notification/page"
+    },
+    "isFallback": false
+  }
+}

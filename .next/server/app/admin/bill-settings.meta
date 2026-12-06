@@ -1,0 +1,39 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/admin/layout,_N_T_/admin/bill-settings/layout,_N_T_/admin/bill-settings/page,_N_T_/admin/bill-settings"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/admin/bill-settings/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 96,
+        "slots": {
+          "children": {
+            "hints": 96,
+            "slots": {
+              "children": {
+                "hints": 160,
+                "slots": null
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/2f4d643d35e9adcc171a39ce00a9e50f98c3185f5b13dcafb17019cc49570c80/$/admin/bill-settings",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/admin/bill-settings/page"
+    },
+    "isFallback": false
+  }
+}
