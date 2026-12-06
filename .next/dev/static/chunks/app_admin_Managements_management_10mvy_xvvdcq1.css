@@ -1,0 +1,454 @@
+/* [project]/app/admin/Managements/management.css [app-client] (css) */
+.mg-page {
+  color: #252b26;
+  width: 100%;
+}
+
+.mg-heading {
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 20px;
+  margin-bottom: 25px;
+  display: flex;
+}
+
+.mg-back {
+  color: #78916b;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 13px;
+  font-size: 12px;
+  text-decoration: none;
+  display: inline-flex;
+}
+
+.mg-heading h1 {
+  color: #173d2b;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 8px;
+  font-size: 25px;
+  display: flex;
+}
+
+.mg-heading h1 svg {
+  color: #527a46;
+}
+
+.mg-heading p {
+  color: #858b84;
+  margin: 0;
+  font-size: 13px;
+}
+
+.mg-primary, .mg-export {
+  cursor: pointer;
+  border: none;
+  border-radius: 7px;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 17px;
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-flex;
+}
+
+.mg-primary {
+  color: #fff;
+  background: #173d2b;
+}
+
+.mg-primary:hover {
+  background: #527a46;
+}
+
+.mg-export {
+  color: #173d2b;
+  background: #edf3ea;
+  border: 1px solid #dce8d8;
+}
+
+.mg-stats {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 15px;
+  margin-bottom: 22px;
+  display: grid;
+}
+
+.mg-stat {
+  background: #fff;
+  border: 1px solid #e8e9e3;
+  border-radius: 9px;
+  flex-direction: column;
+  gap: 9px;
+  min-width: 0;
+  padding: 19px;
+  display: flex;
+}
+
+.mg-stat span {
+  color: #858b84;
+  font-size: 12px;
+}
+
+.mg-stat strong {
+  color: #173d2b;
+  overflow-wrap: anywhere;
+  font-size: 24px;
+}
+
+.mg-stat small {
+  color: #78916b;
+  font-size: 10px;
+}
+
+.mg-panel {
+  background: #fff;
+  border: 1px solid #e8e9e3;
+  border-radius: 10px;
+  padding: 21px;
+}
+
+.mg-panel-heading {
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+  display: flex;
+}
+
+.mg-panel-heading h2 {
+  color: #173d2b;
+  margin: 0 0 6px;
+  font-size: 17px;
+}
+
+.mg-panel-heading p {
+  color: #858b84;
+  margin: 0;
+  font-size: 11px;
+}
+
+.mg-toolbar {
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 18px;
+  display: flex;
+}
+
+.mg-search {
+  color: #78916b;
+  background: #fafbf8;
+  border: 1px solid #e5e8df;
+  border-radius: 7px;
+  flex: 1;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  padding: 11px 13px;
+  display: flex;
+}
+
+.mg-search input {
+  color: #252b26;
+  background: none;
+  border: none;
+  outline: none;
+  width: 100%;
+  min-width: 0;
+  font-size: 12px;
+}
+
+.mg-toolbar select {
+  color: #173d2b;
+  background: #fff;
+  border: 1px solid #e5e8df;
+  border-radius: 7px;
+  outline: none;
+  min-width: 150px;
+  padding: 11px;
+  font-size: 12px;
+}
+
+.mg-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.mg-table {
+  border-collapse: collapse;
+  width: 100%;
+  min-width: 800px;
+}
+
+.mg-table th {
+  text-align: left;
+  white-space: nowrap;
+  color: #173d2b;
+  background: #f3f5ef;
+  padding: 14px 12px;
+  font-size: 11px;
+}
+
+.mg-table td {
+  color: #525a52;
+  white-space: nowrap;
+  border-bottom: 1px solid #edf0e9;
+  padding: 15px 12px;
+  font-size: 12px;
+}
+
+.mg-table tbody tr:hover {
+  background: #fbfcf9;
+}
+
+.mg-status {
+  color: #28643a;
+  background: #edf3ea;
+  border-radius: 20px;
+  padding: 6px 10px;
+  font-size: 10px;
+  font-weight: 600;
+  display: inline-block;
+}
+
+.mg-status.pending, .mg-status.unread, .mg-status.low-stock {
+  color: #a16d17;
+  background: #fff3d8;
+}
+
+.mg-status.inactive, .mg-status.failed, .mg-status.expired, .mg-status.out-of-stock {
+  color: #b52f2f;
+  background: #ffe9e9;
+}
+
+.mg-status.processing, .mg-status.shipped {
+  color: #405b9a;
+  background: #e9efff;
+}
+
+.mg-status.read, .mg-status.published, .mg-status.success, .mg-status.delivered, .mg-status.available, .mg-status.ready {
+  color: #28643a;
+  background: #e8f4e9;
+}
+
+.mg-actions {
+  align-items: center;
+  gap: 7px;
+  display: flex;
+}
+
+.mg-actions button {
+  color: #527a46;
+  cursor: pointer;
+  background: #fff;
+  border: 1px solid #e5e8df;
+  border-radius: 5px;
+  place-items: center;
+  width: 31px;
+  height: 31px;
+  display: grid;
+}
+
+.mg-actions button:hover {
+  background: #edf3ea;
+}
+
+.mg-actions button:last-child {
+  color: #c34444;
+}
+
+.mg-table-footer {
+  color: #858b84;
+  padding-top: 16px;
+  font-size: 11px;
+}
+
+.mg-empty {
+  text-align: center;
+  color: #858b84;
+  padding: 40px 15px;
+}
+
+.mg-empty h3 {
+  color: #173d2b;
+  font-size: 16px;
+}
+
+.mg-empty p {
+  font-size: 12px;
+}
+
+.mg-overlay {
+  z-index: 300;
+  background: #0000008c;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  display: flex;
+  position: fixed;
+  inset: 0;
+  overflow-y: auto;
+}
+
+.mg-modal {
+  background: #fff;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 580px;
+  max-height: 90vh;
+  padding: 25px;
+  overflow-y: auto;
+  box-shadow: 0 15px 50px #0003;
+}
+
+.mg-modal-title {
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 23px;
+  display: flex;
+}
+
+.mg-modal-title h2 {
+  color: #173d2b;
+  margin: 0 0 6px;
+  font-size: 19px;
+}
+
+.mg-modal-title p {
+  color: #858b84;
+  margin: 0;
+  font-size: 12px;
+}
+
+.mg-modal-title > button {
+  color: #173d2b;
+  cursor: pointer;
+  background: #f0f2ed;
+  border: none;
+  border-radius: 50%;
+  width: 33px;
+  height: 33px;
+}
+
+.mg-form-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  display: grid;
+}
+
+.mg-field {
+  flex-direction: column;
+  gap: 8px;
+  display: flex;
+}
+
+.mg-field label {
+  color: #173d2b;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.mg-field input {
+  box-sizing: border-box;
+  border: 1px solid #e0e5dc;
+  border-radius: 6px;
+  outline: none;
+  width: 100%;
+  padding: 12px;
+  font-size: 12px;
+}
+
+.mg-field input:focus {
+  border-color: #527a46;
+}
+
+.mg-modal-actions {
+  border-top: 1px solid #edf0e9;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 25px;
+  padding-top: 18px;
+  display: flex;
+}
+
+.mg-cancel {
+  color: #173d2b;
+  cursor: pointer;
+  background: #f0f1ec;
+  border: none;
+  border-radius: 7px;
+  padding: 12px 18px;
+  font-size: 12px;
+}
+
+@media (max-width: 1000px) {
+  .mg-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .mg-heading {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .mg-heading h1 {
+    font-size: 21px;
+  }
+
+  .mg-heading > button {
+    width: 100%;
+  }
+
+  .mg-panel {
+    padding: 13px;
+  }
+
+  .mg-panel-heading {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .mg-toolbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .mg-toolbar select {
+    width: 100%;
+  }
+
+  .mg-stats {
+    gap: 9px;
+  }
+
+  .mg-stat {
+    padding: 13px;
+  }
+
+  .mg-stat strong {
+    font-size: 20px;
+  }
+
+  .mg-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .mg-modal {
+    padding: 18px;
+  }
+
+  .mg-modal-actions {
+    flex-direction: column;
+  }
+
+  .mg-modal-actions button {
+    width: 100%;
+  }
+}
+
+/*# sourceMappingURL=app_admin_Managements_management_10mvy_xvvdcq1.css.map*/
